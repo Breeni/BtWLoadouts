@@ -1,3 +1,7 @@
+# v1.20.26
+
+- Updated for 12.1.7
+
 # v1.20.25
 
 - Updated instance and character data for Midnight Season 2

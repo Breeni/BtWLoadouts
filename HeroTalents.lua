@@ -683,6 +683,7 @@ function BtWLoadoutsHeroTalentsMixin:OnLoad()
 	self.talentDisplayFramePool = CreateFramePoolCollection();
 	self.talentAnimationFramePoolCollection = CreateFramePoolCollection();
 	self.edgePool = CreateFramePoolCollection();
+	self.buttonOverlayPool = CreateFramePoolCollection();
 	self.gatePool = CreateFramePool("FRAME", self.Scroll:GetScrollChild(), "BtWLoadoutsHeroTalentFrameGateTemplate");
 	self.nodeIDToButton = {};
 	self.buttonsWithDirtyEdges = {};
